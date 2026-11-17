@@ -1,3 +1,7 @@
 welcome to c section
 vvciufvewiubviubiuwviu
+<<<<<<< HEAD
 vufevgiywegfiywgfiywgfiywge
+=======
+bhjbvbujbrdvihlbrliuebliabrvli
+>>>>>>> feature-branch2
